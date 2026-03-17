@@ -1,0 +1,3 @@
+x=22
+total = x/7
+print('22 divide by 7 is:',total)
